@@ -1,0 +1,24 @@
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>{{ doc.title }}</h1>
+<div class="card"><p><strong>Status:</strong> {{ doc.status }}</p><p>{{ doc.description or '' }}</p>
+<p style="margin-top:1rem">
+  <form method="POST" action="{{ url_for('submit_document', did=doc.id) }}" style="display:inline"><button class="btn" type="submit">Submit for Approval</button></form>
+  <form method="POST" action="{{ url_for('approve_document', did=doc.id) }}" style="display:inline;margin-left:.5rem">
+    <input type="hidden" name="decision" value="approved"><button class="btn" type="submit">Approve</button>
+  </form>
+  <form method="POST" action="{{ url_for('approve_document', did=doc.id) }}" style="display:inline;margin-left:.5rem">
+    <input type="hidden" name="decision" value="rejected"><button class="btn btn-danger" type="submit">Reject</button>
+  </form>
+</p></div>
+{% if approvals %}<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Approval History</h2>
+{% for a in approvals %}<div style="border-bottom:1px solid var(--border);padding:.5rem 0"><p>{{ a.decision }}</p><small style="color:var(--muted)">{{ a.decided_at.strftime('%Y-%m-%d %H:%M') if a.decided_at else '' }}</small></div>{% endfor %}</div>{% endif %}
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Comments</h2>
+{% for c in comments %}<div style="border-bottom:1px solid var(--border);padding:.5rem 0"><p>{{ c.body }}</p><small style="color:var(--muted)">{{ c.created_at.strftime('%Y-%m-%d %H:%M') }}</small></div>{% endfor %}
+<form method="POST" style="margin-top:1rem">
+  <div class="field"><label>Add Comment</label><textarea name="body" rows="2"></textarea></div>
+  <button class="btn" type="submit">Comment</button>
+</form></div>
+{% endblock %}
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->

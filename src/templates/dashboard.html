@@ -1,0 +1,17 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total }}</div><div class="label">Total</div></div>
+  <div class="stat"><div class="num">{{ stats.draft }}</div><div class="label">Draft</div></div>
+  <div class="stat"><div class="num">{{ stats.pending }}</div><div class="label">Pending</div></div>
+  <div class="stat"><div class="num">{{ stats.approved }}</div><div class="label">Approved</div></div>
+  <div class="stat"><div class="num">{{ stats.rejected }}</div><div class="label">Rejected</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Recent Documents</h2>
+<table><tr><th>Title</th><th>Status</th><th>Created</th></tr>
+{% for d in recent %}<tr><td><a href="{{ url_for('document_detail', did=d.id) }}">{{ d.title }}</a></td><td>{{ d.status }}</td><td>{{ d.created_at.strftime('%Y-%m-%d') }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->

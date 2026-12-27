@@ -1,0 +1,136 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/CHANGELOG.md",
+      "listed_size": 301,
+      "written_size": 301
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/INSTALL.md",
+      "listed_size": 345,
+      "written_size": 345
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/LICENSE.md",
+      "listed_size": 302,
+      "written_size": 302
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/QUICKSTART.md",
+      "listed_size": 239,
+      "written_size": 239
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/README.md",
+      "listed_size": 261,
+      "written_size": 261
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/SECURITY.md",
+      "listed_size": 293,
+      "written_size": 293
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/START-HERE.md",
+      "listed_size": 336,
+      "written_size": 336
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/SUPPORT.md",
+      "listed_size": 264,
+      "written_size": 264
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/install.sh",
+      "listed_size": 685,
+      "written_size": 685
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/migrations/001_initial.sql",
+      "listed_size": 1331,
+      "written_size": 1331
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/requirements.txt",
+      "listed_size": 231,
+      "written_size": 231
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/app.py",
+      "listed_size": 7712,
+      "written_size": 7712
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/templates/base.html",
+      "listed_size": 3591,
+      "written_size": 3591
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/templates/dashboard.html",
+      "listed_size": 1088,
+      "written_size": 1088
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/templates/document_detail.html",
+      "listed_size": 1502,
+      "written_size": 1502
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/templates/documents.html",
+      "listed_size": 782,
+      "written_size": 782
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/start.sh",
+      "listed_size": 657,
+      "written_size": 657
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/status.sh",
+      "listed_size": 493,
+      "written_size": 493
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/stop.sh",
+      "listed_size": 474,
+      "written_size": 474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/tests/test_ms03_app.py",
+      "listed_size": 4044,
+      "written_size": 4044
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS03-DIGITAL-DOCUMENT-APPROVAL/uninstall.sh",
+      "listed_size": 376,
+      "written_size": 376
+    }
+  ],
+  "skipped": []
+}

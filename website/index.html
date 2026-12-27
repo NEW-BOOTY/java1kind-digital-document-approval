@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digital Document Approval Platform — JAVA1KIND™</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#060606;color:#e6e1d3;font-family:Georgia,"Times New Roman",serif;line-height:1.75;padding:2.5rem 1rem}
+a{color:#e3c565}
+.sheet{max-width:760px;margin:0 auto;background:linear-gradient(180deg,#141310,#0d0d0c);border:1px solid #4a4230;outline:1px solid #26221a;outline-offset:8px;padding:3rem clamp(1.4rem,6vw,3.5rem);box-shadow:0 30px 80px rgba(0,0,0,.8)}
+.brand{display:block;width:190px;margin:0 auto 1.2rem;border-radius:10px;border:1px solid #c9a227}
+.eyebrow{text-align:center;color:#a99f86;letter-spacing:.16em;text-transform:uppercase;font-size:.72rem;font-family:system-ui,sans-serif}
+h1{text-align:center;font-size:clamp(2rem,5vw,2.9rem);line-height:1.15;margin:.6rem 0;color:#f3ead0;font-weight:normal}
+.rule{border:0;border-top:1px solid #c9a227;width:120px;margin:1.4rem auto;position:relative}
+.tag{text-align:center;font-style:italic;color:#cfc7ae;font-size:1.1rem}
+.heroimg{width:100%;display:block;border:1px solid #4a4230;border-radius:6px;margin:1.8rem 0}
+.cta{text-align:center}.btn{display:inline-block;background:#c9a227;color:#111;font-family:system-ui,sans-serif;font-weight:700;padding:.75rem 1.4rem;border-radius:4px;text-decoration:none;margin:.4rem}
+.btn.ghost{background:transparent;color:#e3c565;border:1px solid #c9a227}
+h2{color:#e3c565;font-weight:normal;font-size:1.55rem;border-bottom:1px solid #38321f;padding-bottom:.4rem;margin:2.4rem 0 1rem}
+ol.clauses{padding-left:0;list-style:none;counter-reset:clause}
+ol.clauses li{counter-increment:clause;padding:.7rem 0 .7rem 3.4rem;position:relative;border-bottom:1px dotted #33301f}
+ol.clauses li::before{content:counter(clause) ".";position:absolute;left:.4rem;color:#c9a227;font-size:1.15rem}
+.note{font-style:italic;color:#cfc7ae;border-left:3px solid #a93226;padding-left:1rem}
+code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88em;background:#1e1c16;padding:.1rem .35rem;border-radius:3px;color:#e3c565}
+pre{background:#0a0a09;border:1px solid #33301f;padding:1rem;overflow:auto;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.9rem;line-height:1.5}
+.stamp{transform:rotate(-1.6deg);border:3px double #c9a227;border-radius:10px;padding:1.8rem;margin:2.8rem 0;text-align:center;background:rgba(201,162,39,.05)}
+.stamp h2{border:0;margin-top:0;letter-spacing:.1em;text-transform:uppercase}
+.tiers{display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;margin:1.2rem 0}
+.tier{min-width:150px;border:1px solid #6b5d33;border-radius:8px;padding:1rem;background:rgba(0,0,0,.35)}
+.tier b{display:block;font-size:1.9rem;color:#e3c565}.tier span{font-family:system-ui,sans-serif;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#a99f86}
+footer{text-align:center;color:#a99f86;font-size:.9rem;margin-top:2.5rem;border-top:1px solid #38321f;padding-top:1.4rem}
+</style></head><body>
+<div class="sheet">
+<header>
+<img class="brand" src="assets/brand.webp" alt="JAVA1KIND">
+<p class="eyebrow">JAVA1KIND™ White-Label Micro-SaaS · J1K-MS-DDA-003 · Version 1.0.0</p>
+<h1>Digital Document Approval Platform</h1>
+<hr class="rule">
+<p class="tag">Self-hosted document approval workflow — drafts, submission, approve/reject decisions, and comments.</p>
+<img class="heroimg" src="assets/hero.webp" alt="Dark document sheet bearing a large golden approval seal">
+<p class="cta"><a class="btn" href="mailto:Java1kind@programmer.net?subject=Digital%20Document%20Approval%20Platform">Contact to license</a>
+<a class="btn ghost" href="#pricing">Pricing</a></p>
+</header>
+<main>
+<h2>What it does</h2>
+<ol class="clauses">
+<li>First-run admin setup and login-protected dashboard</li>
+<li>Document records with title and description, starting as drafts</li>
+<li>Submit a draft for approval, then approve or reject it while it is pending approval</li>
+<li>Comments on each document</li>
+<li>Approval history showing each recorded decision and when it was made</li>
+<li>Dashboard counts by status: draft, pending approval, approved, and rejected</li>
+<li>White-label branding via the BRAND_NAME environment variable</li>
+</ol>
+<p class="note">This release manages document records and approval decisions; it does not upload or store document files.</p>
+
+<h2>How it runs</h2>
+<p>Self-hosted Python (3.9+) and Flask with a local SQLite database. No Docker required. Data stays on the machine you run it on, under <code>~/.java1kind/J1K-MS-DDA-003/</code> by default (override with <code>DATA_DIR</code>).</p>
+<pre>./install.sh
+./start.sh
+# Open http://localhost:5103 and complete the first-run setup</pre>
+<p>Configuration via environment variables: <code>SECRET_KEY</code>, <code>BRAND_NAME</code>, <code>DATABASE_URL</code>, <code>DATA_DIR</code>, <code>PORT</code> (default 5103).</p>
+
+<section class="stamp" id="pricing"><h2>Pricing</h2>
+<p>Digital Document Approval Platform is included in the <strong>White-Label Micro-SaaS Collection</strong>:</p>
+<div class="tiers">
+<div class="tier"><span>Intro</span><b>$32</b></div>
+<div class="tier"><span>Pro</span><b>$64</b></div>
+<div class="tier"><span>Commercial</span><b>$129</b></div>
+</div>
+<p>For standalone white-label licensing of this application, contact <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a>.</p></section>
+
+<h2>Contact</h2>
+<p>Licensing and support: <a href="mailto:Java1kind@programmer.net">Java1kind@programmer.net</a></p>
+<p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></p>
+</main>
+<footer>Copyright © 2026 Devin B. Royal. All Rights Reserved. · JAVA1KIND™</footer>
+</div>
+</body></html>
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->

@@ -1,0 +1,14 @@
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Documents</h1>
+<div class="card"><form method="POST">
+  <div class="field"><label>Title</label><input name="title" required></div>
+  <div class="field"><label>Description</label><textarea name="description" rows="2"></textarea></div>
+  <button class="btn" type="submit">Create Document</button>
+</form></div>
+<div class="card"><table><tr><th>Title</th><th>Status</th><th>Created</th></tr>
+{% for d in documents %}<tr><td><a href="{{ url_for('document_detail', did=d.id) }}">{{ d.title }}</a></td><td>{{ d.status }}</td><td>{{ d.created_at.strftime('%Y-%m-%d') }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © Devin B. Royal. All Rights Reserved. -->
